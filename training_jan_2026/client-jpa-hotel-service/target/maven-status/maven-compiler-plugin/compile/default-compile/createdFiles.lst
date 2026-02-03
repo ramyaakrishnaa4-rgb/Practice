@@ -1,0 +1,4 @@
+com\example\demo\ClientJpaHotelServiceApplication.class
+com\example\demo\dto\Hotel.class
+com\example\demo\config\AppConfig.class
+com\example\demo\controllers\ClientHotelController.class
